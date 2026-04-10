@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav{
+    background-color: #020007;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    margin-left: 20px;
+}
+
+span {
+    color: aqua;
+}
+
+.menu2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    gap: 20px;
+    margin-right: 20px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+body {
+    background-color: #0d0d0d;
+}
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+.bem-vindo {
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   margin-left: 110px;
+   margin-bottom: 90px;
+   font-size: 20px;
+   
+}
+
+.notebook {
+    position: relative;
+    margin-right: 200px;
+}
+
+.smartphone {
+    transform: rotate(310deg);
+    z-index: 5;
+    margin-right: 200px;
+    position: absolute;
+    top: 70px;
+    right: -30px;
+}
+
+.lista-produtos {
+    background-color: #000000;
+}
+
+.produtos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px ;
+}
+
+.produtos div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: rgba(64, 64, 64, 0.159);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.produtos div:hover {
+    transform: scale(1.2);
+    background-color: rgba(255, 255, 255, 0);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.produtos div:hover img {
+    transform: scale(1.1);
+}
+
+.produtos div:hover p {
+    color: aqua;
+}
+
+.diferenciais {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 70px;
+}
+
+.pergunta {
+    font-size: 60px;
+}
+
+.card {
+    background-color: #57575729;
+    padding: 20px;
+    border-radius: 8px;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+/* Para o quarto e quinto cards ficarem na segunda linha */card:nth-child(4),
+.card:nth-child(5) {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 250px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: #020007;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-right: 300px;
+    margin-left: 400px;
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background-color: #20ba5a;
+    transform: scale(1.1);
+    box-shadow: 3px 3px 6px #666;
+}
